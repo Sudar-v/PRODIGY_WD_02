@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PROTFOLIO</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: "arial", sans-serif;
+            line-height: 1.6;
+            background: burlywood;
+            color:#333;
+        }
+
+        header{
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: #222;
+            color: #fff;
+            padding: 10px 60px;
+            z-index: 1000;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+        }
+            nav{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                max-width: 1100px;
+                margin: auto;
+
+            }
+            nav h1{
+                font-size: 22px;
+                color: #ff9800;
+            }
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+        nav ul li{
+            margin: 0 15px;
+        }
+        nav ul li a{
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover{
+            color: #ff9800;
+        }
+        section{
+            padding: 80px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        #home{
+            height: 100hv;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: rgb(126, 107, 107);
+            text-align: center;
+            background: linera-gradient(to right,#ff9800,#ff5722);
+        }
+        #home h2{
+            font-size: 80px;
+            margin-bottom: 15px;
+        }
+        #home p{
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+        #home button{
+            padding: 10px 20px;
+            border: none;
+            background: white;
+            color: #ff5722;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        #home button:hover{
+            background: #333;
+            color: white;
+        }
+        /*ABOUT*/
+        #About {
+            text-align: center;
+        }
+        #About h2{
+            color: #ff5722;
+            margin-bottom: 20px;
+        }
+        /*SKILLS*/
+        #skills h2{
+            color: #ff5722;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .skills-list{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .skill{
+            background: #fff;
+            padding: 15px 25px;
+            margin: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+
+        }
+        .skill:hover{
+            transform: scale(1.05);
+        }
+        /*project*/
+        #project h2{
+            color: #333;
+            text-align: center;
+            margin-bottom: 20px;
+
+        }
+        .projects-container{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            
+
+        }
+        .card{
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translate(-5px);
+        }
+        /*contact*/
+        #contact h2{
+        text-align: center;
+        color: #ff5722;
+        margin-bottom: 20px;
+        }
+        form{
+            max-width: 500px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+        }
+        input, textarea{
+            margin: 10px 0;
+            padding: 12px;
+            border: 1px solid white;
+            border-radius: 6px;
+        }
+        button{
+            background:  #ff5722;
+            color:black;
+            border: none;
+            padding: 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        button:hover{
+            background: #f3efee;
+        }
+        footer{
+            background: #333;
+            color: back;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+        
+        @media (max-width: 768px){
+            nav ul{
+            display:none;
+        }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#Home"> home</a></li>
+                <li><a href="#About"> about</a></li>
+                <li><a href="#skills"> skills</a></li>
+                <li><a href="#projects"> projects</a></li>
+                <li><a href="#contact"> contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="Home">
+        <h2>Hi, I'm sudar </h2>   
+    <p> [A passionate web developer ]</p>
+<button onclick="alert('Thank you for visiting!')"> say Hello </button>
+ </section>
+
+ <section id="About">
+        <h2>About me </h2>   
+    <p> I am a computer science student who loves building modern, reponsive websites using Html,CSS, and javascript.A web developer is a professional who designs, builds, and maintains websites and web applications to ensure they are functional, user-friendly, and visually appealing. They work with programming languages like HTML, CSS, and JavaScript for front-end development, and often use technologies such as Node.js, PHP, Python, or databases for back-end development. Web developers play a crucial role in creating responsive and interactive websites that work smoothly across different devices and browsers. They also collaborate with designers, content creators, and clients to bring ideas to life on the internet. With the growing demand for online presence, web developers are essential in shaping how people interact with businesses, services, and information on web.</p>
+ </section>
+
+ <section id="skills">
+        <h2>skills </h2>   
+        <ul>
+            <li>Html,CSS,javascript</li>
+            <li>responsive design</li>
+           <li>react.js,node.js(basics)</li>
+           <li>Git &GitHub</li>
+           </ul>
+           </section>
+
+           <section id="projects">
+            <h2>projects</h2>
+            <div class="card">*Portfolio website</div>
+            <div class="card">*Weather app</div>   
+            <div class="card">*Stopwatch design</div>
+           </section>
+
+           <section id="contact">
+            <h2>contact</h2>
+            <form onsubmit="sendmessage(event)">
+                <input type="text" placeholder="your name" required><br><br>
+                <input type="email" placeholder="your email" required><br><br>
+                <textarea placeholder="your message" required>></textarea><br><br>
+                <button type="submit">send message</button>
+            </form>
+           </section>
+
+           <footer>
+            <p>@ 2025 My portfolio | built with by sudar</p>
+           </footer>
+           <script>
+            function sendmessage(event){
+                event.preventDefault();
+                alert("message sent! I'll get back to you soon.");
+            }
+           </script>
+</body>
+</html>
